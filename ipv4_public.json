@@ -1,0 +1,58 @@
+
+{
+    "Google": {
+        "Standard": {
+            "Servers": ["8.8.8.8", "8.8.4.4"],
+            "isActive": true,
+            "docURL": "https://developers.google.com/speed/public-dns"
+        }
+    },
+    "Quad9": {
+        "Standard": {
+            "Servers": ["9.9.9.9", "149.112.112.112"],
+            "isActive": true,
+            "docURL": "https://quad9.net/service/service-addresses-and-features/"
+        },
+        "Undocumented": {
+            "Servers": ["149.112.112.9"],
+            "isActive": true,
+            "docURL": "https://quad9.net/news/blog/doh-with-quad9-dns-servers/"
+
+        }
+    },
+    "OpenDNS": {
+        "Standard": {
+            "Servers": ["208.67.222.222", "208.67.220.220"],
+            "isActive": true,
+            "docURL": "https://www.opendns.com/setupguide/"
+        }
+    },
+    "Cloudflare": {
+        "Standard": {
+            "Servers": ["1.1.1.1", "1.0.0.1"],
+            "isActive": true,
+            "docURL": "https://developers.cloudflare.com/1.1.1.1/"
+        }
+    },
+    "CleanBrowsing": {
+        "Standard": {
+            "Servers": ["185.228.168.9","185.228.169.9"],
+            "isActive": true,
+            "docURL": "https://developers.cloudflare.com/1.1.1.1/"
+        }
+    },
+    "Verisign": {
+        "Standard": {
+            "Servers": ["64.6.64.6","64.6.65.6"],
+            "isActive": true,
+            "docURL": "https://developers.cloudflare.com/1.1.1.1/"
+        }
+    },
+    "AdGuard": {
+        "Standard": {
+            "Servers": ["94.140.14.14","94.140.15.15"],
+            "isActive": true,
+            "docURL": "https://developers.cloudflare.com/1.1.1.1/"
+        }
+    }
+}
